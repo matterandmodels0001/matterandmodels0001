@@ -6,9 +6,9 @@ Attempting to combine experimental science and engineering with theoretical mode
 
 *Getting it right (most of the time).*
 
-<!--## Most Used Languages
+## Most Used Languages
 
-![Top Languages](./profile/top-langs.svg)-->
+![Top Languages](./profile/top-langs.svg)
 
 
 
