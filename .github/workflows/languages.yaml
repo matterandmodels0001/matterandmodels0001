@@ -29,6 +29,7 @@ jobs:
           options: username=matterandmodels0001&layout=compact&langs_count=10
           path: profile/top-langs.svg
           token: ${{ secrets.GH_TOKEN }}
+          fail_on_error: true
 
       - name: Commit language card
         run: |
